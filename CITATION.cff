@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Open-Digital-Chemistry-Africa: A Reproducible Python Starter Toolkit for Digital Chemistry Education"
+message: "If you use this educational toolkit or framework in your teaching or research, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Chukwuemeka
+    given-names: Evalasting Michael
+    email: evamic98@gmail.com
+    orcid: "https://orcid.org/0009-0001-6793-2473"
+    affiliation: "Department of Industrial Chemistry, University of Lagos, Lagos, Nigeria"
+repository-code: "https://github.com/Evamic/Open-Digital-Chemistry-Africa"
+license: MIT
+keywords:
+  - digital chemistry
+  - cheminformatics
+  - chemical education
+  - Sub-Saharan Africa
+  - open-source scientific software
+  - Python
+  - RDKit
+  - Google Colab
+  - FAIR principles
+version: "1.0.0"
+date-released: "2026-12-07"

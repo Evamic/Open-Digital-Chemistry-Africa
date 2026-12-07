@@ -1,0 +1,11 @@
+reagent_name,formula,molar_mass_g_mol,weighed_mass_g,purity_pct,hazard_class,target_volume_L,effective_mass_g,molarity_mol_L
+Sodium chloride,NaCl,58.44,29.22,99.5,Non-hazardous,0.5,29.074,0.995
+Potassium hydroxide,KOH,56.11,11.22,85.0,Corrosive,0.25,9.537,0.6799
+Copper(II) sulfate pentahydrate,CuSO4.5H2O,249.68,12.48,98.5,Irritant/Env,0.5,12.293,0.0985
+L-Ascorbic acid,C6H8O6,176.12,1.76,99.0,Non-hazardous,0.1,1.742,0.0989
+Potassium permanganate,KMnO4,158.03,1.58,99.0,Oxidizer,1.0,1.564,0.0099
+Sodium carbonate,Na2CO3,105.99,5.3,99.5,Irritant,0.5,5.273,0.0995
+Citric acid,C6H8O7,192.12,9.61,99.5,Irritant,0.5,9.562,0.0995
+Potassium iodide,KI,166.0,8.3,99.0,Non-hazardous,0.5,8.217,0.099
+Ethylenediaminetetraacetic acid,C10H16N2O8,292.24,2.92,99.0,Irritant,0.25,2.891,0.0396
+Salicylic acid,C7H6O3,138.12,1.38,99.0,Irritant,0.1,1.366,0.0989

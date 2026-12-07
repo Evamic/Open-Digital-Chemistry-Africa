@@ -1,0 +1,50 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-07T07:31:23.271583+00:00",
+    "python_version": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "scikit-learn": "1.9.1",
+      "rdkit": "2026.09.3"
+    }
+  },
+  "dataset_checksums": {
+    "delaney_esol_solubility.csv": {
+      "bytes": 96699,
+      "sha256": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189"
+    },
+    "molecule_examples.csv": {
+      "bytes": 544,
+      "sha256": "4d4bfb15db2787b9bfbd83f001db046a10c841983f2da89198314291d472edd9"
+    },
+    "sample_reagents_inventory.csv": {
+      "bytes": 692,
+      "sha256": "2fd1edbcdb9c166dfaf838bd9c193d48584c40bf9a423d398e2cbd09f253dd9b"
+    },
+    "synthetic_analytical_water_quality.csv": {
+      "bytes": 3720,
+      "sha256": "e9c2652e0d2721bce4b184a0368e60a2c12a15168f0e6384f26a4736fbd62551"
+    },
+    "synthetic_calibration_uvvis.csv": {
+      "bytes": 435,
+      "sha256": "e92fc0d6ec695a3f31b2adeed46b700419d3b5eb4b76d97a9154d5bf786689ae"
+    },
+    "synthetic_swv_voltammogram.csv": {
+      "bytes": 9440,
+      "sha256": "b728013804819415a966ca3860d2340ad17dd9e46338c799ff6c66c631f75b36"
+    },
+    "synthetic_uvvis_spectra.csv": {
+      "bytes": 9376,
+      "sha256": "12dc77b4c84b7f64c0900b408cab981f0c6258c0ddc9a2292a1d71549894fc95"
+    }
+  },
+  "random_seed": 42,
+  "bootstrap_ci_demo": {
+    "lower_95": 18.0667,
+    "upper_95": 19.0333
+  }
+}
